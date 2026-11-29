@@ -1,0 +1,33 @@
+# Bağımlılıklar (En kritik klasör)
+node_modules/
+
+# Derlenen Çıktı Klasörleri
+dist/
+build/
+out/
+
+# TypeScript Derleme Çıktıları (npx tsc çalıştırınca oluşan otomatik dosyalar)
+*.js
+*.js.map
+*.d.ts
+*.tsbuildinfo
+
+# Ortam Değişkenleri ve Gizli Şifreler
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Loglar ve Önbellek
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.eslintcache
+
+# Editör ve İşletim Sistemi Dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

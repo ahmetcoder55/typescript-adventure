@@ -1,0 +1,32 @@
+# 1. Satır Sonu (Line Endings) Standardizasyonu
+# Tüm metin dosyalarını otomatik algılar ve Linux/Mac (LF) standardına sabitler
+* text=auto
+
+# TypeScript, React, JS ve yapılandırma dosyalarını kesin olarak LF yap
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# 2. Binary (İkili) Dosyalar
+# Resimlerin veya fontların metin gibi okunup bozulmasını önler
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.woff binary
+*.woff2 binary
+
+# 3. GitHub Dil İstatistikleri (Linguist) Ayarları
+# Derlenen çıktı klasörlerinin veya kilit dosyalarının dil yüzdelerini şişirmesini engeller
+dist/** linguist-vendored
+build/** linguist-vendored
+out/** linguist-vendored
+package-lock.json linguist-generated=true
